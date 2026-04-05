@@ -1,0 +1,31 @@
+# Ignore everything by default
+*
+
+# Allow Go files
+!**/*.go
+!go.mod
+!go.sum
+
+# Allow necessary directories
+!cmd/
+!internal/
+!pkg/
+
+# Ignore test files in build
+**/*_test.go
+
+# Ignore IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Ignore local files
+.env
+uploads/
+*.exe
+*.pdf
+*.mp3
+*.mp4

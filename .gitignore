@@ -1,0 +1,41 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+mom_feature
+server
+
+# Test binary
+*.test
+
+# Output
+*.out
+
+# Environment
+.env
+
+# Uploads
+uploads/
+*.mp4
+*.mp3
+*.wav
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# Air (hot reload)
+tmp/
